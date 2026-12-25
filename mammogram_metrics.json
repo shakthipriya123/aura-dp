@@ -1,0 +1,45 @@
+{
+  "accuracy": 0.5918,
+  "recall_macro": 0.3118,
+  "precision_macro": 0.2148,
+  "f1_macro": 0.2544,
+  "auc_macro": 0.5059,
+  "malignant_sensitivity": 0.0,
+  "benign_sensitivity": 0.0,
+  "normal_sensitivity": 0.9355,
+  "per_class": {
+    "Normal": {
+      "recall": 0.9355,
+      "precision": 0.6444,
+      "f1": 0.7632
+    },
+    "Benign": {
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1": 0.0
+    },
+    "Malignant": {
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1": 0.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      29,
+      1,
+      1
+    ],
+    [
+      9,
+      0,
+      1
+    ],
+    [
+      7,
+      1,
+      0
+    ]
+  ],
+  "n_test_samples": 49
+}

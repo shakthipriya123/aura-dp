@@ -1,0 +1,1744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA-DP | Decentralized Privacy-Preserving Breast Cancer Intelligence</title>
+  <meta name="description" content="A privacy-first digital oncology healthcare and research ecosystem powered by Federated Learning, Differential Privacy, and Explainable AI.">
+  
+  <!-- Modern Medical & Tech Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Chart.js for High-Precision Telemetry Visualizations -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="/static/styles.css?v=4.0">
+</head>
+<body>
+
+  <!-- ==================================================================== -->
+  <!-- 1. PUBLIC LANDING PAGE (AUTHENTIC HEALTH-TECH PRODUCT WEBSITE)       -->
+  <!-- ==================================================================== -->
+  <div id="landingView">
+    
+    <!-- Top Enterprise Navigation Header -->
+    <header class="landing-header">
+      <div class="landing-nav-container">
+        <a href="#hero" class="brand-logo" onclick="navigateToSection('hero')">
+          <div class="brand-icon-shield">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <circle cx="12" cy="11" r="3"/>
+            </svg>
+          </div>
+          <div class="brand-text-group">
+            <span class="brand-title">AURA-DP</span>
+            <span class="brand-sub">Privacy-First Oncology</span>
+          </div>
+        </a>
+
+        <nav class="landing-nav-links" id="landingNavLinks">
+          <a href="javascript:void(0)" class="active" id="navLink-overview" onclick="switchLandingTab('overview')">Overview</a>
+          <a href="javascript:void(0)" id="navLink-how-it-works" onclick="switchLandingTab('how-it-works')">How It Works</a>
+          <a href="javascript:void(0)" id="navLink-portals" onclick="switchLandingTab('portals')">Portals & Access</a>
+          <a href="javascript:void(0)" id="navLink-technology" onclick="switchLandingTab('technology')">Technology & Security</a>
+          <a href="javascript:void(0)" id="navLink-telemetry" onclick="switchLandingTab('telemetry')">Platform Telemetry</a>
+        </nav>
+
+        <div class="landing-nav-actions">
+          <button type="button" class="btn-primary-glow" onclick="showPortalSelectorModal()">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <span>Portal Sign-In</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-badge">
+        <span class="pulse-indicator"></span>
+        <span>Decentralized Clinical Oncology Intelligence</span>
+      </div>
+      
+      <h1 class="hero-title">
+        Next-Generation Breast Cancer Detection.<br>Zero Patient Data Exposure.
+      </h1>
+      
+      <p class="hero-tagline">
+        "Intelligence Without Exposure. Healthcare Without Compromise."
+      </p>
+      
+      <p class="hero-description">
+        AURA-DP connects distributed hospital networks, oncology specialists, patients, and clinical investigators through peer-to-peer federated learning and dual-regularized differential privacy — enabling high-accuracy diagnostic AI without centralizing sensitive patient records.
+      </p>
+      
+      <div class="hero-cta-group">
+        <button type="button" class="btn-hero-primary" onclick="showPortalSelectorModal()">
+          <span>Access Secure Portals</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M13.8 12H3"/></svg>
+        </button>
+        <button type="button" class="btn-hero-secondary" onclick="switchLandingTab('how-it-works')">
+          <span>Explore Architecture</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+        </button>
+      </div>
+
+      <!-- Live Research & Enterprise Metrics Strip -->
+      <div class="hero-metrics-strip">
+        <div class="metric-box">
+          <span class="m-val">96.5%</span>
+          <span class="m-label">Diagnostic Accuracy</span>
+          <span class="m-sub">Dual-Regularized DP</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-box">
+          <span class="m-val">92.9%</span>
+          <span class="m-label">Malignant Recall</span>
+          <span class="m-sub">+4.2% over Conventional FL</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-box">
+          <span class="m-val">99.8%</span>
+          <span class="m-label">Bandwidth Efficiency</span>
+          <span class="m-sub">2.4 KB vs 15.2 MB / round</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-box">
+          <span class="m-val">&epsilon; = 1.0</span>
+          <span class="m-label">Differential Privacy</span>
+          <span class="m-sub">Shadow MIA AUC 0.507 (Cryptographic)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Platform Overview & Core Pillars -->
+    <section id="overview" class="landing-section">
+      <div class="landing-section-subtitle">What AURA-DP Does</div>
+      <h2 class="landing-section-title">A Secure, Privacy-Preserving Health Ecosystem</h2>
+      <p class="landing-section-lead">
+        Cross-institutional cancer diagnostics typically requires sharing raw patient data, violating HIPAA and DPDP regulations. AURA-DP solves this with mathematical privacy guarantees, decentralized topology, and multimodal explainable AI.
+      </p>
+
+      <div class="principles-grid">
+        <div class="principle-card cyan-glow">
+          <div class="principle-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Serverless Directed Ring</h3>
+          <p>Hospital silos communicate directly in a directed ring network. No centralized cloud coordinator exists, eliminating single points of failure, eavesdropping, and server bottlenecks.</p>
+        </div>
+
+        <div class="principle-card teal-glow">
+          <div class="principle-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3>Dual Denoising DP</h3>
+          <p>Calibrated Gaussian noise is injected exclusively into communicated 30-dimensional consensus multipliers once per round, preserving decision boundaries and preventing gradient inversion.</p>
+        </div>
+
+        <div class="principle-card blue-glow">
+          <div class="principle-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>3-Tier Multimodal AI</h3>
+          <p>A comprehensive oncology hierarchy spanning Fine Needle Cytology (WDBC), full-field digital mammography (mini-MIAS), and 40X biopsy histopathology (BreakHis) with Grad-CAM saliency heatmaps.</p>
+        </div>
+
+        <div class="principle-card amber-glow">
+          <div class="principle-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Patient Privacy Sovereignty</h3>
+          <p>Pseudonymous identity credentials, zero-knowledge symptom intake, client-side encrypted vault, and auditable consent controls compliant with the DPDP Act and HIPAA.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 5-Stage Architecture Dataflow -->
+    <section id="how-it-works" class="landing-section bg-subtle">
+      <div class="landing-section-subtitle">Decentralized Intelligence Flow</div>
+      <h2 class="landing-section-title">How Data and Privacy Move Through the Network</h2>
+      <p class="landing-section-lead">
+        At no point are raw patient images, biopsies, or health records transmitted across institution boundaries.
+      </p>
+
+      <div class="architecture-flow-wrapper">
+        <div class="arch-step">
+          <div class="step-num">Step 01</div>
+          <h4>Local Model Optimization</h4>
+          <p>Each hospital node trains on its local clinical partition using primal descent.</p>
+          <span class="step-tag">Local Privacy Firewall</span>
+        </div>
+        <div class="arch-arrow">&rarr;</div>
+        
+        <div class="arch-step">
+          <div class="step-num">Step 02</div>
+          <h4>Dual Perturbation</h4>
+          <p>Calibrated differential privacy noise is added to the 30-dim consensus multipliers.</p>
+          <span class="step-tag">&epsilon; = 1.0, &delta; = 10&minus;5</span>
+        </div>
+        <div class="arch-arrow">&rarr;</div>
+
+        <div class="arch-step">
+          <div class="step-num">Step 03</div>
+          <h4>Directed Ring Consensus</h4>
+          <p>Perturbed scalar vectors circulate through the peer-to-peer ring (2.4 KB/round).</p>
+          <span class="step-tag">H1 &rarr; H2 &rarr; ... &rarr; H6</span>
+        </div>
+        <div class="arch-arrow">&rarr;</div>
+
+        <div class="arch-step">
+          <div class="step-num">Step 04</div>
+          <h4>Adaptive Feedback Control</h4>
+          <p>Closed-loop proportional controller dynamically updates shrinkage coefficient.</p>
+          <span class="step-tag">||&lambda;||₂ &le; 2.54 Bounded</span>
+        </div>
+        <div class="arch-arrow">&rarr;</div>
+
+        <div class="arch-step">
+          <div class="step-num">Step 05</div>
+          <h4>Multimodal Bedside AI</h4>
+          <p>Consensus weights evaluate imaging, biopsy slides, and standardized NCCN pathways.</p>
+          <span class="step-tag">Grad-CAM Heatmaps</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Four Integrated Portals (Role Gateways with Direct Login) -->
+    <section id="portals" class="landing-section">
+      <div class="landing-section-subtitle">Role-Based Ecosystem</div>
+      <h2 class="landing-section-title">Four Integrated Portals. Authenticated & Isolated.</h2>
+      <p class="landing-section-lead">
+        Each stakeholder operates within a secure, dedicated environment designed specifically for their role and privacy boundary.
+      </p>
+
+      <div class="four-portals-grid">
+        <!-- Portal 1: AURA NETWORK -->
+        <div class="portal-card-main portal-card-network">
+          <div class="p-card-top">
+            <div class="p-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <span class="p-role-badge">Hospitals</span>
+          </div>
+          <h3>AURA NETWORK</h3>
+          <div class="p-sub-title">Hospital Network & Federated Ring Portal</div>
+          <p class="p-desc">Manage the 6-hospital directed ring, monitor real-time node health, inspect the Failed Hospital Registry, and evaluate single-hop automated bypass routing.</p>
+          <ul class="p-features">
+            <li>Interactive 6-node directed ring SVG</li>
+            <li>Automated single-hop bypass on node dropout</li>
+            <li>Real-time dual norm stability tracking</li>
+            <li>Network bandwidth & participation analytics</li>
+          </ul>
+          <button type="button" class="btn-enter-p" onclick="navigateToPortalLogin('network')">
+            <span>Sign In to Network Portal</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+        <!-- Portal 2: AURA CARE -->
+        <div class="portal-card-main portal-card-care">
+          <div class="p-card-top">
+            <div class="p-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <span class="p-role-badge">Patients</span>
+          </div>
+          <h3>AURA CARE</h3>
+          <div class="p-sub-title">Confidential Patient Portal</div>
+          <p class="p-desc">Zero-knowledge health portal with pseudonymous registration, clinical symptom intake, printable doctor consultation briefs, and HIPAA/DPDP data sovereignty.</p>
+          <ul class="p-features">
+            <li>Zero-knowledge pseudonymous ID generation</li>
+            <li>Evidence-based breast health symptom triage</li>
+            <li>Printable pre-consultation physician brief</li>
+            <li>Granular AI & research consent dashboard</li>
+          </ul>
+          <button type="button" class="btn-enter-p" onclick="navigateToPortalLogin('care')">
+            <span>Sign In to Patient Portal</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+        <!-- Portal 3: AURA CLINICAL -->
+        <div class="portal-card-main portal-card-clinical">
+          <div class="p-card-top">
+            <div class="p-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <span class="p-role-badge">Oncologists</span>
+          </div>
+          <h3>AURA CLINICAL</h3>
+          <div class="p-sub-title">Doctor Diagnostic Workstation</div>
+          <p class="p-desc">Specialist clinical workstation with patient lookups, MobileNetV2 mini-MIAS mammography Grad-CAM, BreakHis 40X pathology AI, and 5-stage NCCN care pathways.</p>
+          <ul class="p-features">
+            <li>mini-MIAS Mammogram AI with Grad-CAM heatmaps</li>
+            <li>BreakHis 40X digital pathology slide classifier</li>
+            <li>WDBC Fine Needle Aspirate cytology evaluator</li>
+            <li>Standardized 5-stage NCCN clinical care pathway</li>
+          </ul>
+          <button type="button" class="btn-enter-p" onclick="navigateToPortalLogin('clinical')">
+            <span>Sign In to Clinical Workstation</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+
+        <!-- Portal 4: AURA RESEARCH -->
+        <div class="portal-card-main portal-card-research">
+          <div class="p-card-top">
+            <div class="p-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <span class="p-role-badge">Investigators</span>
+          </div>
+          <h3>AURA RESEARCH</h3>
+          <div class="p-sub-title">Research Library & Privacy Laboratory</div>
+          <p class="p-desc">Dedicated research environment featuring 15 peer-reviewed publications with verified DOIs, interactive Research Gap Explorer, competitor benchmark lab, and shadow MIA audits.</p>
+          <ul class="p-features">
+            <li>15 verified research publications with DOIs</li>
+            <li>Interactive Research Gap Explorer</li>
+            <li>Platform Comparison Lab (vs BreastInsight & FedAvg)</li>
+            <li>Empirical Shadow-Model MIA Privacy Audit</li>
+          </ul>
+          <button type="button" class="btn-enter-p" onclick="navigateToPortalLogin('research')">
+            <span>Sign In to Research Portal</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Technology & Mathematical Privacy -->
+    <section id="technology" class="landing-section bg-subtle">
+      <div class="landing-section-subtitle">Security Framework</div>
+      <h2 class="landing-section-title">Rigorous Mathematical & Clinical Privacy Guarantees</h2>
+      <p class="landing-section-lead">
+        Engineered specifically to solve the clinical recall collapse and privacy vulnerabilities inherent in standard medical AI.
+      </p>
+
+      <div class="privacy-callout-banner">
+        <div>
+          <h3>Dual-Regularized (&epsilon;, &delta;)-Differential Privacy</h3>
+          <p>
+            Standard DP-SGD injects high-variance noise on mini-batch gradients, causing diagnostic recall collapse below 88%. AURA-DP injects calibrated Gaussian noise strictly into 30 scalar consensus multipliers once per round, bounding dual norm drift (||&lambda;||₂ &le; 2.54) while maintaining 92.9% malignant recall.
+          </p>
+        </div>
+        <div class="shield-badge">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="3"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Platform Telemetry & Live Consortium Network -->
+    <section id="telemetry" class="landing-section">
+      <div class="landing-section-subtitle">Real-Time Infrastructure Telemetry</div>
+      <h2 class="landing-section-title">Consortium Network State & Privacy Telemetry</h2>
+      <p class="landing-section-lead">
+        Real-time telemetry across the 6-hospital peer-to-peer federated ring, differential privacy noise injection, and dual norm stability.
+      </p>
+
+      <div class="telemetry-dashboard-grid">
+        <div class="telemetry-card">
+          <div class="tel-header">
+            <span class="tel-badge online">● 6 Nodes Active</span>
+            <h4>Consortium Network Topology</h4>
+          </div>
+          <div class="tel-nodes-grid">
+            <div class="tel-node-pill active"><strong>H1</strong> Apollo Oncology (Primary)</div>
+            <div class="tel-node-pill active"><strong>H2</strong> Tata Memorial Center</div>
+            <div class="tel-node-pill active"><strong>H3</strong> AIIMS New Delhi</div>
+            <div class="tel-node-pill active"><strong>H4</strong> Fortis Cancer Institute</div>
+            <div class="tel-node-pill active"><strong>H5</strong> Max Super Specialty</div>
+            <div class="tel-node-pill active"><strong>H6</strong> Manipal Comprehensive</div>
+          </div>
+          <div class="tel-meta-line">
+            <span>Directed Ring: <strong>H1 &rarr; H2 &rarr; H3 &rarr; H4 &rarr; H5 &rarr; H6 &rarr; H1</strong></span>
+            <span>Failure Mode: <strong>Single-Hop Dynamic Bypass Active</strong></span>
+          </div>
+        </div>
+
+        <div class="telemetry-card">
+          <div class="tel-header">
+            <span class="tel-badge bound">||&lambda;||₂ &le; 2.54 Bounded</span>
+            <h4>Dual Regularization & Privacy Budget</h4>
+          </div>
+          <div class="tel-metrics-row">
+            <div class="tel-stat-box">
+              <span class="t-val">2.4 KB</span>
+              <span class="t-lbl">Bandwidth / Round</span>
+              <span class="t-sub">99.8% vs Centralized FL (15.2 MB)</span>
+            </div>
+            <div class="tel-stat-box">
+              <span class="t-val">&epsilon; = 1.0</span>
+              <span class="t-lbl">Privacy Parameter</span>
+              <span class="t-sub">&delta; = 10&minus;5 (Gaussian Noise)</span>
+            </div>
+            <div class="tel-stat-box">
+              <span class="t-val">0.507</span>
+              <span class="t-lbl">Shadow MIA AUC</span>
+              <span class="t-sub">Near Chance Accuracy (0.500)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="telemetry-datasets-strip" style="margin-top: 25px;">
+        <div class="dataset-box">
+          <div class="d-icon">🔬</div>
+          <div>
+            <strong>WDBC Cytology Cohort</strong>
+            <p>569 Fine Needle Aspirate cases &bull; 30-dimensional morphometric nuclear features</p>
+          </div>
+        </div>
+        <div class="dataset-box">
+          <div class="d-icon">📷</div>
+          <div>
+            <strong>mini-MIAS Mammography Cohort</strong>
+            <p>322 Bilateral digital mammograms &bull; MobileNetV2 Grad-CAM saliency mapping</p>
+          </div>
+        </div>
+        <div class="dataset-box">
+          <div class="d-icon">🧪</div>
+          <div>
+            <strong>BreakHis 40X Pathology Cohort</strong>
+            <p>1,995 Microscopic breast tumor biopsy slides &bull; Ductal & Lobular Carcinoma</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="landing-footer" id="contact">
+      <div class="footer-inner">
+        <div class="footer-col-main">
+          <div class="brand-logo">
+            <div class="brand-icon-shield">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.3"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <span class="brand-title">AURA-DP</span>
+          </div>
+          <p class="footer-text">
+            Adaptive DP-Norm: Next-Generation Privacy-Preserving Breast Cancer Healthcare and Decentralized Research Ecosystem.
+          </p>
+          <div class="footer-badge-line">
+            <span>● 6 Hospital Nodes Online</span> &nbsp;|&nbsp; <span>● Zero Raw Data Transfer</span> &nbsp;|&nbsp; <span>● Cryptographic TLS 1.3</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Portals</h4>
+          <ul>
+            <li><a href="javascript:void(0)" onclick="navigateToPortalLogin('network')">AURA NETWORK (Hospital)</a></li>
+            <li><a href="javascript:void(0)" onclick="navigateToPortalLogin('care')">AURA CARE (Patient)</a></li>
+            <li><a href="javascript:void(0)" onclick="navigateToPortalLogin('clinical')">AURA CLINICAL (Doctor)</a></li>
+            <li><a href="javascript:void(0)" onclick="navigateToPortalLogin('research')">AURA RESEARCH (Investigator)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Security & Standards</h4>
+          <ul>
+            <li><a href="#technology">Differential Privacy (&epsilon;=1.0)</a></li>
+            <li><a href="#overview">Serverless P2P Topology</a></li>
+            <li><a href="#how-it-works">Single-Hop Ring Bypass</a></li>
+            <li><a href="#overview">DPDP Act 2023 / HIPAA Ready</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Consortium Telemetry</h4>
+          <p style="font-size: 12.5px; line-height: 1.6; color: #94a3b8;">
+            Consensus Bandwidth: <strong>2.4 KB / round</strong><br>
+            Payload: 30 Scalar Dual Vectors<br>
+            Multi-Center Cohort: <strong>569 Cytology + 322 MIAS + 1,995 BreakHis</strong>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <span>&copy; 2026 AURA-DP Ecosystem. Privacy-Preserving Clinical Oncology AI.</span>
+        <span>"Intelligence Without Exposure. Healthcare Without Compromise."</span>
+      </div>
+    </footer>
+
+  </div>
+
+
+  <!-- ==================================================================== -->
+  <!-- 2. DEDICATED PORTAL AUTHENTICATION & LOGIN PAGE (authView)            -->
+  <!-- ==================================================================== -->
+  <div id="authView" style="display: none;">
+    <div class="auth-page-container">
+      
+      <!-- Auth Page Top Header -->
+      <div class="auth-top-nav">
+        <button type="button" class="btn-back-home" onclick="returnToLanding()">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          <span>Return to Public Website</span>
+        </button>
+        <div class="auth-nav-brand">
+          <span class="auth-brand-name">AURA-DP</span>
+          <span class="auth-brand-tag">Secure Portal Access Gateway</span>
+        </div>
+      </div>
+
+      <!-- Main Central Authentication Card -->
+      <div class="auth-card-wrapper">
+        <div class="auth-card" id="authCard">
+          
+          <div class="auth-card-header">
+            <div class="auth-portal-icon-box" id="authPortalIconBox">
+              <!-- Dynamically populated icon -->
+            </div>
+            <div>
+              <span class="auth-portal-badge" id="authPortalBadge">AURA CLINICAL</span>
+              <h2 id="authPortalHeading">Oncology Doctor Workstation Sign-In</h2>
+              <p id="authPortalSubheading">Enter your verified credentials to access authorized diagnostic workflows.</p>
+            </div>
+          </div>
+
+          <!-- Auth Notice / Security Pill -->
+          <div class="auth-security-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span id="authSecurityNotice">Zero-Knowledge Verification • End-to-End TLS 1.3 • HIPAA & DPDP Compliant</span>
+          </div>
+
+          <!-- Dynamic Authentication Form -->
+          <form id="formPortalLogin" onsubmit="handlePortalLoginSubmit(event)">
+            
+            <div id="authFieldsContainer">
+              <!-- Populated by JavaScript according to portal role -->
+            </div>
+
+            <button type="submit" class="btn-primary-block" id="btnSubmitLogin" style="margin-top: 20px;">
+              <span>Authenticate & Enter Portal</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </form>
+
+          <!-- Quick Evaluator / Demo Access Box -->
+          <div class="auth-demo-box">
+            <div class="auth-demo-head">
+              <span class="pulse-indicator"></span>
+              <strong>Quick 1-Click Evaluator Access</strong>
+            </div>
+            <p style="font-size: 11.5px; color: #64748b; margin-bottom: 10px;">
+              For live testing & major project demonstration, instantly authenticate with pre-authorized role credentials:
+            </p>
+            <button type="button" class="btn-demo-quick-login" id="btnQuickDemoLogin" onclick="triggerQuickDemoLogin()">
+              <!-- Injected by JavaScript -->
+            </button>
+          </div>
+
+          <div class="auth-switch-link">
+            <span>Need to access a different portal?</span>
+            <a href="javascript:void(0)" onclick="showPortalSelectorModal()">Switch Portal Gateway &rarr;</a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ==================================================================== -->
+  <!-- 3. ACTIVE PROTECTED PORTAL CONTAINER                                -->
+  <!-- ==================================================================== -->
+  <div id="portalContainer" style="display: none;">
+    
+    <!-- Scoped Top Portal Workspace Navigation -->
+    <header class="active-portal-header">
+      <div class="active-brand-link">
+        <div class="portal-header-left">
+          <a href="javascript:void(0)" class="portal-logo-link" onclick="returnToLanding()" title="Return to Main Website">
+            <div class="portal-icon-box" id="activePortalIcon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <div id="activePortalBrandTitle" class="active-portal-name">AURA NETWORK</div>
+              <div id="activePortalSubtitle" class="active-portal-sub">Hospital Network & Federated Ring Portal</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="portal-header-right">
+          <!-- Active Authenticated User Profile Pill -->
+          <div class="user-role-pill" id="activeUserRoleBadge">
+            <span class="role-dot"></span>
+            <span id="activeUserRoleText">Consortium Admin</span>
+          </div>
+
+          <!-- Switch Portal Dropdown Button -->
+          <button type="button" class="btn-portal-action" onclick="showPortalSelectorModal()" title="Switch to another portal">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+            <span>Switch Portal</span>
+          </button>
+
+          <!-- Secure Sign-Out Button -->
+          <button type="button" class="btn-portal-exit" onclick="signOutActivePortal()" title="Sign Out & Lock Portal">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>
+            <span>Sign Out</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Sub-View Workspaces Body -->
+    <div class="portal-content-body">
+
+      <!-- ================================================================== -->
+      <!-- PORTAL 1 WORKSPACE: AURA NETWORK (HOSPITAL NETWORK)                -->
+      <!-- ================================================================== -->
+      <div id="portalSectionNetwork" class="portal-sub-view" style="display: none;">
+        
+        <div class="subnav-bar">
+          <button class="subnav-btn active" onclick="switchNetworkTab('topology')">1. 6-Node Directed Ring</button>
+          <button class="subnav-btn" onclick="switchNetworkTab('training')">2. Federated Learning Monitor</button>
+          <button class="subnav-btn" onclick="switchNetworkTab('failures')">3. Failed Hospital Registry <span class="badge-count" id="failedCountBadge">1</span></button>
+          <button class="subnav-btn" onclick="switchNetworkTab('simulation')">4. Network Failure Simulation</button>
+          <button class="subnav-btn" onclick="switchNetworkTab('analytics')">5. Network Analytics</button>
+        </div>
+
+        <!-- Tab 1: 6-Node Ring Topology -->
+        <div id="netTabTopology" class="subtab-pane active">
+          <div class="section-title-strip">
+            <div>
+              <h3>Peer-to-Peer Directed Ring Architecture (H1 &rarr; H2 &rarr; ... &rarr; H6 &rarr; H1)</h3>
+              <p>Autonomous consensus with single-hop bypass fault tolerance. No central server or coordinator bottleneck.</p>
+            </div>
+            <div class="ring-legend">
+              <span class="leg-item"><span class="leg-dot" style="background: #0ea5e9;"></span> Active Ring Link</span>
+              <span class="leg-item"><span class="leg-dot" style="background: #38bdf8;"></span> Single-Hop Bypass</span>
+              <span class="leg-item"><span class="leg-dot" style="background: #e11d48;"></span> Offline / Bypassed</span>
+            </div>
+          </div>
+
+          <div class="network-layout-grid">
+            <div class="card">
+              <h4>Directed Consensus Ring Canvas</h4>
+              <p class="card-caption">Click any hospital node to inspect local cohort telemetry, Dirichlet class skew, and dual norm state.</p>
+              <div id="svgRingWrapper" class="svg-ring-container">
+                <!-- SVG Dynamically Rendered by JavaScript -->
+              </div>
+            </div>
+
+            <div>
+              <div class="card">
+                <h4>Consortium Hospital Silos</h4>
+                <p class="card-caption">Participating clinical oncology centers under Dirichlet class heterogeneity (&alpha;=1.0):</p>
+                <div id="hospitalCardsGrid" class="hospital-cards-grid">
+                  <!-- Populated by JavaScript -->
+                </div>
+              </div>
+
+              <div class="card">
+                <h4>Non-IID Dirichlet Class Heterogeneity</h4>
+                <div style="height: 190px;">
+                  <canvas id="chartHeterogeneity"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: FL Training Monitor -->
+        <div id="netTabTraining" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Real-Time Federated Training Controller</h3>
+              <p>Configure consensus parameters, evaluate Adaptive DP-Norm closed-loop shrinkage, and observe live dual norm stability.</p>
+            </div>
+          </div>
+
+          <div class="grid-2-col">
+            <div class="card">
+              <h4>Run Federated Training</h4>
+              <form id="formFLTraining">
+                <div class="form-group">
+                  <label>Consensus / Optimization Algorithm</label>
+                  <select id="flMethodSelect" class="form-input">
+                    <option value="dp_norm_adaptive" selected>Adaptive DP-Norm (Closed-Loop Controller, Ours)</option>
+                    <option value="dp_norm_fixed">Fixed DP-Norm (Fukami et al. 2024, Fixed alpha=0.10)</option>
+                    <option value="fedavg_dp">FedAvg-DP (Shukla et al. 2025, Central Server)</option>
+                    <option value="dp_admm">DP-ADMM (Zhang et al. 2020, Primal Perturbation)</option>
+                    <option value="centralized">Centralized Pooled Upper Bound (HIPAA Violation Baseline)</option>
+                  </select>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group col-6">
+                    <label>Privacy Budget (&epsilon;)</label>
+                    <select id="flEpsilonSelect" class="form-input">
+                      <option value="1.0" selected>&epsilon; = 1.0 (Strict Cryptographic Privacy)</option>
+                      <option value="1.9">&epsilon; = 1.9 (Clinical Benchmark Setting)</option>
+                      <option value="5.0">&epsilon; = 5.0 (Relaxed Budget)</option>
+                      <option value="0.5">&epsilon; = 0.5 (Ultra-High Privacy)</option>
+                    </select>
+                  </div>
+                  <div class="form-group col-6">
+                    <label>Communication Rounds</label>
+                    <input type="number" id="flRoundsInput" value="25" min="5" max="100" class="form-input">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label>Dirichlet Non-IID Skew Severity (&alpha;)</label>
+                  <input type="number" id="flAlphaDirInput" value="1.0" step="0.1" min="0.1" max="10.0" class="form-input">
+                  <small class="form-tip">&alpha;=1.0 represents high clinical class distribution skew across hospitals.</small>
+                </div>
+
+                <button type="submit" class="btn-primary-block" id="btnStartTraining">
+                  <span>Start Federated Consensus Execution</span>
+                </button>
+              </form>
+
+              <div class="training-live-box">
+                <div class="live-progress-head">
+                  <span id="flProgressStatus">Awaiting training initiation...</span>
+                  <span id="flProgressPct">0%</span>
+                </div>
+                <div class="progress-bar-track">
+                  <div id="flProgressBarFill" class="progress-bar-fill" style="width: 0%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="card">
+                <h4>Dual Norm Bounded Stability (||&lambda;||₂ &le; 2.54)</h4>
+                <div style="height: 200px;">
+                  <canvas id="chartDualNorm"></canvas>
+                </div>
+              </div>
+              <div class="card">
+                <h4>Clinical Recall & Accuracy Tracking</h4>
+                <div style="height: 200px;">
+                  <canvas id="chartAccuracyConvergence"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Failed Hospital Registry -->
+        <div id="netTabFailures" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Failed Hospital Registry & Dropout Log</h3>
+              <p>Cryptographically logged dropout occurrences with single-hop bypass audit trails.</p>
+            </div>
+            <div class="registry-filter-group">
+              <label>Filter:</label>
+              <select id="filterFailureStatus" class="form-input-sm" onchange="loadFailedHospitalRegistry()">
+                <option value="">All Statuses</option>
+                <option value="Active Failure">Active Failure</option>
+                <option value="Recovered">Recovered</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="table-responsive-wrapper">
+              <table class="data-table" id="tableFailedHospitalRegistry">
+                <thead>
+                  <tr>
+                    <th>Log ID</th>
+                    <th>Hospital Node</th>
+                    <th>Round</th>
+                    <th>Failure Reason</th>
+                    <th>Status</th>
+                    <th>Last Active</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="tbodyFailedHospitalRegistry">
+                  <!-- Populated by JavaScript -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Network Failure Simulation -->
+        <div id="netTabSimulation" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Hospital Failure Injection Sandbox</h3>
+              <p>Simulate socket termination, cross-institutional delay, or primal stalls to test single-hop bypass in real time.</p>
+            </div>
+          </div>
+
+          <div class="grid-2-col">
+            <div class="card">
+              <h4>Inject Network Interruption</h4>
+              <form id="formSimulateFailure">
+                <div class="form-group">
+                  <label>Target Hospital Node</label>
+                  <select id="simTargetHospital" class="form-input">
+                    <!-- Populated dynamically -->
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label>Interruption Mode</label>
+                  <select id="simFailureType" class="form-input">
+                    <option value="disconnection">TLS Socket Termination & Node Dropout</option>
+                    <option value="delay">Cross-Institutional Gateway Latency Spike (>12,000ms)</option>
+                    <option value="training_stall">Primal Thread Deadlock</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label>Failure Injection Round</label>
+                  <input type="number" id="simFailedRound" value="18" min="1" max="100" class="form-input">
+                </div>
+
+                <button type="submit" class="btn-warning-block">
+                  <span>Inject Failure & Engage Bypass</span>
+                </button>
+              </form>
+            </div>
+
+            <div class="card">
+              <h4>Single-Hop Bypass Routing Logic</h4>
+              <p class="card-caption">When Hospital $H_i$ drops out, the ring routes immediately from $H_{i-1}$ to $H_{i+1}$:</p>
+              
+              <div class="bypass-demo-diagram">
+                <div class="bypass-step ok">
+                  <div class="b-node">H1</div>
+                  <small>Active</small>
+                </div>
+                <div class="bypass-arrow">&rarr;</div>
+                <div class="bypass-step fail">
+                  <div class="b-node">H2</div>
+                  <small>Offline</small>
+                </div>
+                <div class="bypass-arrow">&rarr;</div>
+                <div class="bypass-step bypass">
+                  <div class="b-node">H3</div>
+                  <small>Bypass Target</small>
+                </div>
+              </div>
+              
+              <p style="font-size: 12px; color: #64748b; margin-top: 14px;">
+                The ring avoids waiting for unresponsive coordinators, ensuring global consensus converges without latency spikes.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 5: Network Analytics -->
+        <div id="netTabAnalytics" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Network Transmission & Efficiency Analytics</h3>
+              <p>Comparative efficiency metrics demonstrating the bandwidth advantages of scalar dual vector communication.</p>
+            </div>
+          </div>
+
+          <div class="grid-2-col">
+            <div class="card">
+              <h4>Communication Overhead: P2P Ring vs. Centralized Server</h4>
+              <p class="card-caption">99.8% bandwidth reduction achieved by circulating 30 scalar multipliers (120 bytes) instead of full model weights (15.2 MB).</p>
+              <div style="height: 240px;">
+                <canvas id="chartBandwidthBar"></canvas>
+              </div>
+            </div>
+
+            <div class="card">
+              <h4>Hospital Cohort Sample Weights</h4>
+              <p class="card-caption">Distribution of clinical samples across the 6 collaborating hospital nodes.</p>
+              <div style="height: 240px;">
+                <canvas id="chartNodeParticipation"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- ================================================================== -->
+      <!-- PORTAL 2 WORKSPACE: AURA CARE (CONFIDENTIAL PATIENT PORTAL)        -->
+      <!-- ================================================================== -->
+      <div id="portalSectionCare" class="portal-sub-view" style="display: none;">
+        
+        <div class="subnav-bar">
+          <button class="subnav-btn active" onclick="switchCareTab('dashboard')">1. Patient Overview</button>
+          <button class="subnav-btn" onclick="switchCareTab('symptoms')">2. Breast Health Triage</button>
+          <button class="subnav-btn" onclick="switchCareTab('records')">3. Encrypted Vault</button>
+          <button class="subnav-btn" onclick="switchCareTab('appointments')">4. Consultations</button>
+          <button class="subnav-btn" onclick="switchCareTab('privacy')">5. Consent Dashboard</button>
+        </div>
+
+        <!-- Tab 1: Patient Overview -->
+        <div id="careTabDashboard" class="subtab-pane active">
+          <div class="patient-overview-grid">
+            <div class="patient-id-card">
+              <div class="id-label">Confidential Pseudonymous Identity</div>
+              <div class="id-val" id="displayPatientId">AURA-PT-7X92K841</div>
+              <div class="id-caption">
+                Generated via cryptographically secure pseudo-random tokenization. No email, phone number, or government identifier is stored.
+              </div>
+              <div style="margin-top: 20px;">
+                <button type="button" class="btn-secondary-sm" onclick="generateNewPatientAccount()">
+                  Generate New Pseudonymous ID
+                </button>
+              </div>
+            </div>
+
+            <div class="card">
+              <h4>Encrypted Health Timeline</h4>
+              <div class="timeline-stream" id="patientTimelineStream">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Breast Health Questionnaire -->
+        <div id="careTabSymptoms" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Confidential Breast Health Symptom Intake</h3>
+              <p>Self-reported clinical triage evaluated against standard NCCN clinical decision guidelines.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <form id="formSymptomTriage">
+              <h4>Reported Chief Complaints (Select all that apply):</h4>
+              
+              <div class="symptom-checkbox-grid" id="symptomCheckboxGrid">
+                <label class="symptom-check-card">
+                  <input type="checkbox" value="Palpable breast mass (painless, firm)">
+                  <div>
+                    <span class="s-text">Palpable Breast Lump</span>
+                    <span class="s-sub">Firm, irregular or non-tender discrete mass</span>
+                  </div>
+                </label>
+
+                <label class="symptom-check-card">
+                  <input type="checkbox" value="Skin dimpling or peau d'orange texture">
+                  <div>
+                    <span class="s-text">Skin Dimpling or Tethering</span>
+                    <span class="s-sub">Focal retraction or peau d'orange appearance</span>
+                  </div>
+                </label>
+
+                <label class="symptom-check-card">
+                  <input type="checkbox" value="Spontaneous bloody nipple discharge">
+                  <div>
+                    <span class="s-text">Spontaneous Nipple Discharge</span>
+                    <span class="s-sub">Unilateral, bloody or clear fluid from single duct</span>
+                  </div>
+                </label>
+
+                <label class="symptom-check-card">
+                  <input type="checkbox" value="Recent nipple inversion or asymmetry">
+                  <div>
+                    <span class="s-text">Recent Nipple Inversion</span>
+                    <span class="s-sub">Newly developed asymmetrical retraction</span>
+                  </div>
+                </label>
+
+                <label class="symptom-check-card">
+                  <input type="checkbox" value="Axillary lymph node enlargement">
+                  <div>
+                    <span class="s-text">Axillary Swelling</span>
+                    <span class="s-sub">Palpable lump in armpit or supraclavicular fossa</span>
+                  </div>
+                </label>
+
+                <label class="symptom-check-card">
+                  <input type="checkbox" value="Focal persistent breast pain">
+                  <div>
+                    <span class="s-text">Focal Breast Discomfort</span>
+                    <span class="s-sub">Non-cyclical pain localized to one quadrant</span>
+                  </div>
+                </label>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group col-6">
+                  <label>Anatomical Quadrant</label>
+                  <select id="symptomQuadrantSelect" class="form-input">
+                    <option value="Upper Outer Quadrant (UOQ)" selected>Upper Outer Quadrant (UOQ - Most Common)</option>
+                    <option value="Upper Inner Quadrant (UIQ)">Upper Inner Quadrant (UIQ)</option>
+                    <option value="Lower Outer Quadrant (LOQ)">Lower Outer Quadrant (LOQ)</option>
+                    <option value="Lower Inner Quadrant (LIQ)">Lower Inner Quadrant (LIQ)</option>
+                    <option value="Retroareolar / Subareolar">Retroareolar / Central Region</option>
+                  </select>
+                </div>
+
+                <div class="form-group col-6">
+                  <label>Duration of Symptoms</label>
+                  <select id="symptomDurationSelect" class="form-input">
+                    <option value="Less than 2 weeks">&lt; 2 weeks (Acute onset)</option>
+                    <option value="2 to 6 weeks" selected>2 to 6 weeks (Persistent)</option>
+                    <option value="6 weeks to 3 months">6 weeks to 3 months</option>
+                    <option value="Greater than 3 months">&gt; 3 months (Chronic)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Family Oncology History</label>
+                <select id="symptomFamilyHistorySelect" class="form-input">
+                  <option value="No first-degree relatives with breast or ovarian cancer" selected>No first-degree relatives</option>
+                  <option value="First-degree relative diagnosed > 50 years of age">Mother or sister diagnosed after age 50</option>
+                  <option value="First-degree relative diagnosed < 50 years of age">Mother or sister diagnosed before age 50</option>
+                  <option value="Multiple relatives or verified BRCA1/BRCA2 mutation">Multiple affected relatives / Known BRCA carrier</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn-primary-block">
+                <span>Evaluate & Generate Clinical Consultation Brief</span>
+              </button>
+            </form>
+
+            <div id="briefOutputContainer" class="brief-box" style="display: none; margin-top: 20px;">
+              <div class="brief-head">
+                <h4>Physician Consultation Brief</h4>
+                <button type="button" class="btn-secondary-sm" onclick="printGeneratedBrief()">
+                  Print / Save PDF Slip
+                </button>
+              </div>
+              <pre id="briefPreText" class="brief-pre"></pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Records Vault -->
+        <div id="careTabRecords" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Confidential Records Vault</h3>
+              <p>Client-side encrypted imaging scans and pathology reports.</p>
+            </div>
+          </div>
+
+          <div class="grid-2-col">
+            <div class="card">
+              <h4>Encrypt & Upload Medical Record</h4>
+              <div class="form-group">
+                <label>Category</label>
+                <select id="uploadRecordCategory" class="form-input">
+                  <option value="Screening Mammogram">Diagnostic Mammogram Scan</option>
+                  <option value="Ultrasound Scan">Targeted Breast Ultrasound</option>
+                  <option value="Pathology Report">Histopathology / Cytology Report</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Document Title</label>
+                <input type="text" id="uploadRecordTitle" value="Bilateral Diagnostic Mammogram" class="form-input">
+              </div>
+              <button type="button" class="btn-primary-block" onclick="mockUploadPatientRecord()">
+                <span>Encrypt (AES-256) & Store in Vault</span>
+              </button>
+            </div>
+
+            <div class="card">
+              <h4>Stored Encrypted Records</h4>
+              <div id="patientVaultList" class="vault-list">
+                <!-- Dynamically populated -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Appointments -->
+        <div id="careTabAppointments" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Specialist Consultation Scheduling</h3>
+              <p>Book confidential clinical evaluation sessions across consortium hospital centers.</p>
+            </div>
+          </div>
+
+          <div class="grid-2-col">
+            <div class="card">
+              <h4>Book an Appointment</h4>
+              <form id="formBookAppointment">
+                <div class="form-group">
+                  <label>Consortium Hospital Center</label>
+                  <select id="apptHospitalSelect" class="form-input">
+                    <!-- Populated dynamically -->
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Oncology Specialist</label>
+                  <select id="apptDoctorSelect" class="form-input">
+                    <option value="Dr. S. K. Rao (Consultant Surgical Oncologist)" selected>Dr. S. K. Rao (Consultant Surgical Oncologist)</option>
+                    <option value="Dr. Ananya Sharma (Breast Radiologist)">Dr. Ananya Sharma (Breast Radiologist)</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <div class="form-group col-6">
+                    <label>Preferred Date</label>
+                    <input type="date" id="apptDateInput" value="2026-11-28" class="form-input">
+                  </div>
+                  <div class="form-group col-6">
+                    <label>Time Slot</label>
+                    <select id="apptTimeSlot" class="form-input">
+                      <option value="10:30 AM" selected>10:30 AM</option>
+                      <option value="02:00 PM">02:00 PM</option>
+                    </select>
+                  </div>
+                </div>
+                <button type="submit" class="btn-primary-block">
+                  <span>Confirm Specialist Consultation</span>
+                </button>
+              </form>
+            </div>
+
+            <div class="card">
+              <h4>Confirmed Appointments</h4>
+              <div id="patientApptsList">
+                <div class="timeline-entry">
+                  <div class="t-bullet" style="background: #0d9488;"></div>
+                  <div class="t-body">
+                    <h5>Consultation with Dr. S. K. Rao</h5>
+                    <p>Metro Health Oncology • Nov 28, 2026 at 10:30 AM • Confirmed</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 5: Consent Dashboard -->
+        <div id="careTabPrivacy" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Privacy & Research Consent Dashboard</h3>
+              <p>Complete data rights management compliant with DPDP Act 2023 and HIPAA.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h4>Dynamic Consent Permissions</h4>
+            
+            <div class="consent-toggle-row">
+              <div class="toggle-info">
+                <h5>AI Diagnostic Decision Support</h5>
+                <p>Allow authorized oncology specialists to evaluate your records with Grad-CAM neural assistance.</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="consentAiToggle" checked onchange="handleConsentChange()">
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div class="consent-toggle-row">
+              <div class="toggle-info">
+                <h5>Federated Research Multiplier Inclusion</h5>
+                <p>Contribute strictly anonymized dual consensus updates to the decentralized research ring.</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="consentFlToggle" onchange="handleConsentChange()">
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <h4 style="margin-top: 24px;">Patient Data Rights</h4>
+            <div style="display: flex; gap: 10px;">
+              <button type="button" class="btn-secondary-sm" onclick="alert('Exporting your full encrypted health package (ZIP)...')">
+                Export Encrypted Health Package
+              </button>
+              <button type="button" class="btn-danger-sm" onclick="confirmDataDeletion()">
+                Purge All Records (Right to be Forgotten)
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- ================================================================== -->
+      <!-- PORTAL 3 WORKSPACE: AURA CLINICAL (DOCTOR WORKSTATION)             -->
+      <!-- ================================================================== -->
+      <div id="portalSectionClinical" class="portal-sub-view" style="display: none;">
+        
+        <div class="subnav-bar">
+          <button class="subnav-btn active" onclick="switchClinicalTab('workspace')">1. Doctor Workstation</button>
+          <button class="subnav-btn" onclick="switchClinicalTab('mammography')">2. Mammography AI (mini-MIAS)</button>
+          <button class="subnav-btn" onclick="switchClinicalTab('histopathology')">3. Histopathology 40X AI (BreakHis)</button>
+          <button class="subnav-btn" onclick="switchClinicalTab('cytology')">4. FNA Cytology Lab (WDBC)</button>
+          <button class="subnav-btn" onclick="switchClinicalTab('pathway')">5. 5-Stage NCCN Care Pathway</button>
+        </div>
+
+        <!-- Tab 1: Clinical Workstation -->
+        <div id="clinTabWorkspace" class="subtab-pane active">
+          <div class="grid-2-col">
+            <div class="card">
+              <h4>Authorized Patient Directory</h4>
+              <div class="form-group">
+                <input type="text" id="clinPatientSearchInput" placeholder="Search by Pseudonym ID..." class="form-input-sm" oninput="filterClinicalPatients()">
+              </div>
+              <div id="clinPatientListContainer" class="clin-patient-list">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <div class="card">
+              <h4>Attending Doctor Clinical Evaluation</h4>
+              <form id="formClinicalNote">
+                <div class="form-group">
+                  <label>Selected Patient ID</label>
+                  <input type="text" id="clinSelectedPatientId" value="AURA-PT-7X92K841" class="form-input" readonly>
+                </div>
+                <div class="form-group">
+                  <label>Physical Examination Findings</label>
+                  <textarea id="clinExamFindings" rows="3" class="form-input">Palpable, firm 1.8cm discrete lesion identified in upper outer quadrant (UOQ). Overlying skin tethering noted.</textarea>
+                </div>
+                <div class="form-group">
+                  <label>NCCN Care Pathway Stage</label>
+                  <select id="clinNccnCareStage" class="form-input">
+                    <option value="Stage 1: Clinical Triage & Risk Stratification">Stage 1: Clinical Triage & Risk Stratification</option>
+                    <option value="Stage 2: Diagnostic Imaging & Grad-CAM Analysis" selected>Stage 2: Diagnostic Imaging & Grad-CAM Analysis</option>
+                    <option value="Stage 3: Fine Needle Cytology & Core Needle Biopsy">Stage 3: Fine Needle Cytology & Core Needle Biopsy</option>
+                    <option value="Stage 4: Multidisciplinary Staging & Consensus">Stage 4: Multidisciplinary Staging & Consensus</option>
+                    <option value="Stage 5: Personalized Adjuvant Treatment Pathway">Stage 5: Personalized Adjuvant Treatment Pathway</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Diagnostic Observation</label>
+                  <textarea id="clinObservation" rows="2" class="form-input">Recommend immediate targeted ultrasound and 14-gauge core needle biopsy.</textarea>
+                </div>
+                <div class="form-group">
+                  <label style="display: flex; align-items: center; gap: 8px;">
+                    <input type="checkbox" id="clinBiopsyCheckbox" checked>
+                    <span>Recommend Core Needle Biopsy</span>
+                  </label>
+                </div>
+                <button type="submit" class="btn-primary-block">
+                  <span>Save Clinical Evaluation to Record</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Mammography AI & Grad-CAM -->
+        <div id="clinTabMammogram" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Mammography AI (mini-MIAS Cohort)</h3>
+              <p>MobileNetV2 neural classification with real-time gradient-weighted class activation mapping (Grad-CAM).</p>
+            </div>
+          </div>
+
+          <div class="ai-screening-grid">
+            <div class="card">
+              <h4>Input Mammogram Image</h4>
+              <p class="card-caption">Select an authentic sample from the mini-MIAS cohort or upload a DICOM/PNG scan:</p>
+              
+              <div class="sample-pills-row" id="mammoSamplesRow">
+                <!-- Populated dynamically -->
+              </div>
+
+              <div class="upload-dropzone" id="mammoDropzone">
+                <input type="file" id="mammoFileInput" accept=".pgm,.png,.jpg,.jpeg" style="display: none;">
+                <div class="dropzone-text" onclick="document.getElementById('mammoFileInput').click()">
+                  <span class="icon">📷</span>
+                  <span>Click to browse or drop mammogram file</span>
+                  <small>Supported: mini-MIAS PGM, PNG, JPG (Sample images in sample_images_for_upload\1_Mammograms)</small>
+                </div>
+              </div>
+              <div id="mammoSelectedFileLabel" style="margin-top: 10px; font-size: 12.5px; color: #38bdf8; font-weight: 600; min-height: 18px;"></div>
+
+              <button type="button" id="btnRunMammoInference" class="btn-primary-block" style="margin-top: 15px;" onclick="runMammogramInference()">
+                <span>Run MobileNetV2 & Generate Grad-CAM</span>
+              </button>
+            </div>
+
+            <div class="card">
+              <div class="viewer-head">
+                <h4>Original Scan vs. Neural Grad-CAM Saliency</h4>
+                <div class="toggle-group">
+                  <button type="button" class="btn-toggle active" id="btnToggleMammoBoth" onclick="setMammoViewMode('both')">Side-by-Side</button>
+                  <button type="button" class="btn-toggle" id="btnToggleMammoOverlay" onclick="setMammoViewMode('overlay')">Overlay</button>
+                </div>
+              </div>
+
+              <div class="dual-image-viewer" id="mammoImageViewer">
+                <div class="img-box">
+                  <span class="img-tag">Original Scan</span>
+                  <img id="mammoOriginalImg" src="/image-model/sample-image/mdb001" alt="Mammogram Scan">
+                </div>
+                <div class="img-box">
+                  <span class="img-tag gradcam">Grad-CAM Heatmap</span>
+                  <img id="mammoHeatmapImg" src="/static/fig5_gradcam.png" alt="Grad-CAM Heatmap">
+                </div>
+              </div>
+
+              <div id="mammoResultCard" class="diagnostic-result-card" style="margin-top: 15px;">
+                <div class="diag-header">
+                  <div>
+                    <span class="diag-label">AI PREDICTED CLASSIFICATION:</span>
+                    <h3 id="mammoPredictedClass" class="text-benign">Awaiting Inference</h3>
+                  </div>
+                  <div class="diag-conf-box">
+                    <span class="conf-val" id="mammoConfidenceScore">--%</span>
+                    <span class="conf-label">Model Confidence</span>
+                  </div>
+                </div>
+                <div id="mammoBiradsBadge" style="margin-top: 6px; font-size: 12px; font-weight: 700; color: #38bdf8;"></div>
+                <p id="mammoInterpretation" class="diag-desc" style="margin-top: 8px;">
+                  Select a mammogram scan above or click Browse to upload your scan. The scan will preview immediately on the right side.
+                </p>
+                <div id="mammoClinicalDetails" style="margin-top: 10px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Histopathology 40X AI -->
+        <div id="clinTabHistopathology" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Histopathology 40X Biopsy Classification (BreakHis)</h3>
+              <p>Confirmatory digital pathology evaluation of microscopic breast tissue slides with cellular atypia Grad-CAM localization.</p>
+            </div>
+          </div>
+
+          <div class="ai-screening-grid">
+            <div class="card">
+              <h4>Input 40X Biopsy Slide</h4>
+              <p class="card-caption">Select an authentic sample from BreakHis 40X or upload a microscopic slide (BreakHis images available in sample_images_for_upload\1_Mammograms\BreakHis_Histopathology_Images):</p>
+              
+              <div class="sample-pills-row" id="histoSamplesRow">
+                <!-- Populated dynamically -->
+              </div>
+
+              <div class="upload-dropzone" id="histoDropzone">
+                <input type="file" id="histoFileInput" accept=".png,.jpg,.jpeg,.bmp" style="display: none;">
+                <div class="dropzone-text" onclick="document.getElementById('histoFileInput').click()">
+                  <span class="icon">🔬</span>
+                  <span>Click to browse or drop BreakHis slide image</span>
+                  <small>High-resolution 40X RGB Slide (PNG/JPG)</small>
+                </div>
+              </div>
+              <div id="histoSelectedFileLabel" style="margin-top: 10px; font-size: 12.5px; color: #38bdf8; font-weight: 600; min-height: 18px;"></div>
+
+              <button type="button" id="btnRunHistoInference" class="btn-primary-block" style="margin-top: 15px;" onclick="runHistoInference()">
+                <span>Classify Tissue & Generate Grad-CAM</span>
+              </button>
+            </div>
+
+            <div class="card">
+              <div class="viewer-head">
+                <h4>Biopsy Slide & Pathology Activation Map</h4>
+              </div>
+
+              <div class="dual-image-viewer" id="histoImageViewer">
+                <div class="img-box">
+                  <span class="img-tag">Microscopic 40X Slide</span>
+                  <img id="histoOriginalImg" src="/static/fig5_gradcam.png" alt="Pathology Slide">
+                </div>
+                <div class="img-box">
+                  <span class="img-tag gradcam">Pathology Saliency</span>
+                  <img id="histoHeatmapImg" src="/static/fig5_gradcam.png" alt="Grad-CAM Saliency">
+                </div>
+              </div>
+
+              <div id="histoResultCard" class="diagnostic-result-card" style="margin-top: 15px;">
+                <div class="diag-header">
+                  <div>
+                    <span class="diag-label">TISSUE PATHOLOGY EVALUATION:</span>
+                    <h3 id="histoPredictedClass" class="text-benign">Awaiting Inference</h3>
+                  </div>
+                  <div class="diag-conf-box">
+                    <span class="conf-val" id="histoConfidenceScore">--%</span>
+                    <span class="conf-label">Confidence</span>
+                  </div>
+                </div>
+                <p id="histoInterpretation" class="diag-desc" style="margin-top: 8px;">
+                  Select a BreakHis slide above or browse a slide image to preview immediately and run deep learning pathology classification.
+                </p>
+                <div id="histoClinicalDetails" style="margin-top: 10px;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Cytology Prediction (WDBC 30 Features) -->
+        <div id="clinTabCytology" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Fine Needle Aspirate (FNA) Cytology Model</h3>
+              <p>30 continuous nuclear morphological features evaluated against the federated consensus model weights.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h4>Select Patient Record or Enter Cytology Morphometrics</h4>
+            <div class="form-row" style="margin-bottom: 15px;">
+              <div class="col-6">
+                <label>Hospital Partition</label>
+                <select id="cytoHospitalSelect" class="form-input" onchange="loadCytologyPatients()">
+                  <!-- Populated dynamically -->
+                </select>
+              </div>
+              <div class="col-6">
+                <label>Patient Record in Database</label>
+                <select id="cytoPatientSelect" class="form-input" onchange="loadSelectedPatientFeatures()">
+                  <!-- Populated dynamically -->
+                </select>
+              </div>
+            </div>
+
+            <div id="wdbcFeaturesGrid" class="features-input-grid">
+              <!-- Populated by JavaScript -->
+            </div>
+
+            <button type="button" class="btn-primary-block" style="margin-top: 15px;" onclick="runCytologyInference()">
+              <span>Compute Federated Diagnostic Prediction</span>
+            </button>
+
+            <div id="cytoResultBox" class="diagnostic-result-card" style="display: none; margin-top: 20px;">
+              <div class="diag-header">
+                <div>
+                  <span class="diag-label">CYTOLOGY RESULT:</span>
+                  <h3 id="cytoResultClass">MALIGNANT</h3>
+                </div>
+                <div class="diag-conf-box">
+                  <span class="conf-val" id="cytoResultProb">95.4%</span>
+                  <span class="conf-label">Malignancy Probability</span>
+                </div>
+              </div>
+              <div id="cytoRiskBadge" class="status-pill status-danger" style="margin-top: 10px;">High Risk</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 5: 5-Stage NCCN Care Pathway -->
+        <div id="clinTabPathway" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Standardized 5-Stage NCCN Clinical Care Pathway</h3>
+              <p>Translating algorithmic probability scores into bedside diagnostic and treatment workflows.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="pathway-stepper-container" id="nccnPathwayStepper">
+              <!-- Populated by JavaScript -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- ================================================================== -->
+      <!-- PORTAL 4 WORKSPACE: AURA RESEARCH (EXCLUSIVE RESEARCH WORKSPACE)   -->
+      <!-- ================================================================== -->
+      <div id="portalSectionResearch" class="portal-sub-view" style="display: none;">
+        
+        <div class="subnav-bar">
+          <button class="subnav-btn active" onclick="switchResearchTab('papers')">1. Literature Library (15 Papers)</button>
+          <button class="subnav-btn" onclick="switchResearchTab('gaps')">2. Research Gap Explorer</button>
+          <button class="subnav-btn" onclick="switchResearchTab('platforms')">3. Platform Benchmark Lab</button>
+          <button class="subnav-btn" onclick="switchResearchTab('experiments')">4. Experiment Lab & MIA Audit</button>
+          <button class="subnav-btn" onclick="switchResearchTab('tracker')">5. Citation Studio</button>
+        </div>
+
+        <!-- Tab 1: 15 Verified Research Papers Library -->
+        <div id="resTabPapers" class="subtab-pane active">
+          <div class="section-title-strip">
+            <div>
+              <h3>Curated Literature Library with Verified DOIs (15 Papers)</h3>
+              <p>Peer-reviewed foundation across Differential Privacy, Federated Learning, and Explainable AI.</p>
+            </div>
+          </div>
+
+          <div class="search-strip">
+            <input type="text" id="paperSearchInput" placeholder="Search by author, title, algorithm..." class="form-input-sm" oninput="filterResearchPapers()">
+            <select id="paperCategoryFilter" class="form-input-sm" onchange="filterResearchPapers()">
+              <option value="">All Categories</option>
+              <option value="Differential Privacy">Differential Privacy</option>
+              <option value="Federated Learning">Federated Learning</option>
+              <option value="Explainable AI">Explainable AI</option>
+              <option value="Medical Oncology">Medical Oncology</option>
+            </select>
+          </div>
+
+          <div id="papersCardsContainer" class="papers-grid">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Tab 2: Research Gap Explorer -->
+        <div id="resTabGaps" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Interactive Research Gap Explorer</h3>
+              <p>Directly mapping published literature limitations against AURA-DP's technical advances with verified evidence.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="table-responsive-wrapper">
+              <table class="data-table" id="tableResearchGaps">
+                <thead>
+                  <tr>
+                    <th>Research Parameter</th>
+                    <th>Literature Citation</th>
+                    <th>Identified Limitation in SOTA</th>
+                    <th>Proposed Research Opportunity</th>
+                    <th>AURA-DP Status</th>
+                    <th>Implementation & Evidence</th>
+                  </tr>
+                </thead>
+                <tbody id="tbodyResearchGaps">
+                  <!-- Populated dynamically -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Platform Benchmark Lab (Exclusively in Research Portal) -->
+        <div id="resTabPlatforms" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Platform Benchmark & Competitor Analysis Lab</h3>
+              <p>Architectural and clinical comparison between AURA-DP, BreastInsight (Commercial CAD), FedAvg-DP (Shukla 2025), and Centralized Baselines.</p>
+            </div>
+          </div>
+
+          <!-- Master Research Comparison Table -->
+          <div class="card" style="margin-bottom: 24px;">
+            <h4>Comprehensive Architecture & Performance Matrix</h4>
+            <div class="table-responsive-wrapper" style="margin-top: 14px;">
+              <table class="benchmark-table">
+                <thead>
+                  <tr>
+                    <th>Architecture / Platform</th>
+                    <th>Network Topology</th>
+                    <th>Privacy Mechanism</th>
+                    <th>Malignant Recall</th>
+                    <th>Accuracy</th>
+                    <th>Bandwidth Overhead</th>
+                    <th>Dual Norm Stability</th>
+                    <th>Multimodal Coverage</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="highlight-row">
+                    <td><strong>AURA-DP (Our Platform)</strong></td>
+                    <td><span class="status-pill status-success">6-Node Directed Ring</span></td>
+                    <td>Dual Denoising + Adaptive &alpha; (&epsilon;=1.0)</td>
+                    <td><strong>92.9%</strong></td>
+                    <td><strong>96.5%</strong></td>
+                    <td><strong>2.4 KB / round</strong></td>
+                    <td><span class="status-pill status-success">Bounded (&le; 2.54)</span></td>
+                    <td>Cytology (WDBC) + Mammogram (MIAS) + Biopsy (BreakHis)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>BreastInsight (Commercial CAD)</strong></td>
+                    <td>Centralized Cloud</td>
+                    <td>TLS / Disk Encryption (Zero DP)</td>
+                    <td>94.1%</td>
+                    <td>95.0%</td>
+                    <td>High (Raw DICOM Uploads)</td>
+                    <td>N/A</td>
+                    <td>Mammography & DBT only (Unimodal)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>FedAvg-DP (Shukla et al. 2025)</strong></td>
+                    <td>Central Star Server</td>
+                    <td>DP-SGD (Gradient Noise)</td>
+                    <td><span class="status-pill status-danger">87.8% (Severe Drop)</span></td>
+                    <td>92.3%</td>
+                    <td>15.2 MB / round</td>
+                    <td>N/A</td>
+                    <td>Mammography only</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Fixed DP-Norm (Fukami et al. 2024)</strong></td>
+                    <td>Ring Topology</td>
+                    <td>Dual Denoising (Fixed &alpha;)</td>
+                    <td>76.2%</td>
+                    <td>84.2%</td>
+                    <td>2.4 KB / round</td>
+                    <td><span class="status-pill status-danger">Explodes (||&lambda;||₂ &gt; 100)</span></td>
+                    <td>Synthetic toy datasets only</td>
+                  </tr>
+                  <tr>
+                    <td><strong>DP-ADMM (Zhang et al. 2020)</strong></td>
+                    <td>Decentralized Mesh</td>
+                    <td>Primal Parameter Noise</td>
+                    <td>80.9%</td>
+                    <td>87.8%</td>
+                    <td>2.4 KB / round</td>
+                    <td>Divergent under Dirichlet skew</td>
+                    <td>Sensor networks only</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="platformCardsContainer" class="platform-comparisons-grid">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Tab 4: FL Experiment Lab & Privacy Sweeps -->
+        <div id="resTabExperiments" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Experiment Laboratory & Empirical Privacy Auditing</h3>
+              <p>Configure algorithmic sweeps, audit differential privacy budgets, and execute shadow-model Membership Inference Attacks (MIA).</p>
+            </div>
+          </div>
+
+          <div class="grid-2-col">
+            <div class="card">
+              <h4>Trigger Shadow-Model MIA Privacy Audit</h4>
+              <p class="card-caption">Simulate an external adversary attempting to infer whether specific patient cytology records were included in training.</p>
+              
+              <div class="form-group">
+                <label>Adversary Architecture</label>
+                <select id="miaAdversaryModel" class="form-input">
+                  <option value="lr" selected>Logistic Regression Shadow Classifier</option>
+                  <option value="mlp">Multi-Layer Perceptron (3-Layer MLP)</option>
+                  <option value="rf">Random Forest Ensembled Attacker</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Number of Random Seeds</label>
+                <input type="number" id="miaSeedsInput" value="5" min="1" max="10" class="form-input">
+              </div>
+
+              <button type="button" class="btn-primary-block" onclick="runResearcherMiaSweep()">
+                <span>Run Empirical Privacy Audit (Shadow MIA)</span>
+              </button>
+
+              <div id="miaAuditResultBox" class="audit-result-summary" style="display: none; margin-top: 15px;">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <div class="card">
+              <h4>Mathematical Privacy Invariants</h4>
+              <p class="card-caption">Rigorously proven differential privacy guarantees under Theorem 1:</p>
+              
+              <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; font-size: 13px; line-height: 1.6;">
+                <p><strong>1. Dual Multiplier L2 Sensitivity:</strong></p>
+                <code style="display: block; background: #ffffff; padding: 8px; border: 1px solid #cbd5e1; border-radius: 4px; margin: 6px 0;">&Delta;2(&lambda;) = 2 &bull; &tau; / (&gamma; &bull; &mu;) &le; 0.124</code>
+                <p><strong>2. Gaussian Mechanism Noise Variance:</strong></p>
+                <code style="display: block; background: #ffffff; padding: 8px; border: 1px solid #cbd5e1; border-radius: 4px; margin: 6px 0;">&sigma;² &ge; 2 &bull; ln(1.25 / &delta;) &bull; (&Delta;2)² / &epsilon;²</code>
+                <p><strong>3. Empirical Memorization Metric:</strong></p>
+                <code style="display: block; background: #ffffff; padding: 8px; border: 1px solid #cbd5e1; border-radius: 4px; margin: 6px 0;">AUC = 0.507 &plusmn; 0.012 &approx; 0.500 (Chance Accuracy)</code>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 5: Contribution Tracker & Citations -->
+        <div id="resTabTracker" class="subtab-pane">
+          <div class="section-title-strip">
+            <div>
+              <h3>Citation Studio & Research Milestones</h3>
+              <p>Exportable academic citation formats (IEEE / BibTeX / APA) and verified technical deliverables.</p>
+            </div>
+          </div>
+
+          <div class="grid-2-col">
+            <div class="card">
+              <h4>Major Technical Deliverables</h4>
+              <div class="milestones-stream" id="researchMilestonesStream">
+                <!-- Injected via JavaScript -->
+              </div>
+            </div>
+
+            <div class="card">
+              <h4>Citation Export Studio</h4>
+              <div class="form-group">
+                <label>Citation Format</label>
+                <select id="citationFormatSelect" class="form-input" onchange="updateCitationExportText()">
+                  <option value="ieee">IEEE Transaction Citation</option>
+                  <option value="bibtex">BibTeX Entry</option>
+                  <option value="apa">APA 7th Edition</option>
+                </select>
+              </div>
+              <textarea id="citationExportArea" rows="8" class="form-input" style="font-family: var(--font-mono); font-size: 11px;" readonly></textarea>
+              <button type="button" class="btn-secondary-sm" style="margin-top: 10px;" onclick="copyCitationToClipboard()">
+                Copy Citation to Clipboard
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ==================================================================== -->
+  <!-- MODALS: PORTAL SELECTOR & HOSPITAL NODE INSPECTOR                    -->
+  <!-- ==================================================================== -->
+  
+  <!-- 1. Portal Selector Gateway Modal -->
+  <div id="portalSelectorModal" class="modal-backdrop" style="display: none;">
+    <div class="modal-box modal-lg">
+      <div class="modal-header">
+        <div>
+          <h3>Select AURA-DP Portal Gateway</h3>
+          <p>Choose your authorized operational role to proceed to the secure sign-in page:</p>
+        </div>
+        <button type="button" class="btn-close-modal" onclick="closePortalSelectorModal()">&times;</button>
+      </div>
+      <div class="modal-portals-grid">
+        <div class="modal-portal-btn" onclick="navigateToPortalLogin('network')">
+          <div class="m-icon" style="color: #0284c7;">🌐</div>
+          <strong>AURA NETWORK</strong>
+          <small>Hospital Consortium & Directed Ring</small>
+        </div>
+        <div class="modal-portal-btn" onclick="navigateToPortalLogin('care')">
+          <div class="m-icon" style="color: #0d9488;">🛡️</div>
+          <strong>AURA CARE</strong>
+          <small>Confidential Patient Health Portal</small>
+        </div>
+        <div class="modal-portal-btn" onclick="navigateToPortalLogin('clinical')">
+          <div class="m-icon" style="color: #2563eb;">🩺</div>
+          <strong>AURA CLINICAL</strong>
+          <small>Oncology Doctor Diagnostic Workstation</small>
+        </div>
+        <div class="modal-portal-btn" onclick="navigateToPortalLogin('research')">
+          <div class="m-icon" style="color: #7c3aed;">📚</div>
+          <strong>AURA RESEARCH</strong>
+          <small>Research Library & Privacy Laboratory</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Hospital Node Inspector Modal -->
+  <div id="nodeInspectorModal" class="modal-backdrop" style="display: none;">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="inspectorModalTitle">Hospital Node Inspector</h3>
+        <button type="button" class="btn-close-modal" onclick="closeNodeInspectorModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="inspectorModalBody">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript App Engine -->
+  <script src="/static/app.js?v=4.0"></script>
+</body>
+</html>
